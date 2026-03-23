@@ -1,0 +1,8 @@
+body {
+    background-color: burlywood;
+    color: lightblue;
+    font-family: arial;
+    font-size: 16pt;
+    background-image: url("pictures/background.jpg");
+    background-size: 100%;
+}
